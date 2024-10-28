@@ -110,6 +110,49 @@ After that restart we can see above that the rules are still there.
   
 # Task 3: Secure WebApp Against SQL Injection Attacks
   
+We have two SQL Injection vulnerabilities that need mitigation.
+
+## First Vulnerability
+
+The first one is located in the search.jsp file. A user can currently input a search term that contains sql keywords and can make smart use of this to interact directly with our database. In order to avoid this we will use prepared statements so that the sql query and the data are handled seperately by the backend rather than handled on the frontend.
+  
+This is the vulnerability which is not currently using a prepared statement.
+  
+![image](https://github.com/user-attachments/assets/7dfd9082-7900-49c5-b389-3f4517d969d8)
+  
+Now with some tweaks to use a prepared statement instead of a normal statement our code looks like this
+  
+![image](https://github.com/user-attachments/assets/88616418-a294-4671-be46-9cdb59677b12)
+  
+## Second Vulnerability
+  
+The second vulnerability is located in the Login.java file here:
+  
+![image](https://github.com/user-attachments/assets/e66557eb-5cbe-4dd3-a96c-bfaf9599baf5)
+  
+This has the same issue as in the jsp file above and therefore requires the same fix.
+   
+![image](https://github.com/user-attachments/assets/93a5250f-823c-49b0-89db-fd4073497000)
+  
+In the screenshot above I applied the same fix as in the first vulnerability but this time with 2 different variables as input
+  
+![image](https://github.com/user-attachments/assets/d084a8ef-f293-43e1-b50f-14b256c75d1e)
+  
+I also needed to add the import for PreparedStatement as there was no wildcard import
+  
+## Now that the vulnerability has been fixed in the code all we need to do now is compile the new patched code.
+  
+![image](https://github.com/user-attachments/assets/dfd95b93-52a3-4a38-bb18-0b0d37cb7c8e)
+  
+I used the script to compile the code rather than doing it manually.
+  
+# Task 4: Secure Against Cross-site Scripting (XSS) Attacks
+  
+
+
+
+
+  
 
 
   
