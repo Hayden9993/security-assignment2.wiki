@@ -42,6 +42,18 @@ This can be achieved by changing the default value from yes to no for the option
   
 ![image](https://github.com/user-attachments/assets/885b7d59-1296-42c0-832b-216c165f923a)
   
-## Installing Fail2ban
-
 ## Configuring Fail2ban
+  
+Firstly we need to install fail2ban using apt
+  
+![image](https://github.com/user-attachments/assets/d60e68b5-e091-417c-b1c5-006e6f6a58a4)
+  
+Now we need to configure the newly installed fail2ban at ```/etc/fail2ban/jail.conf```
+  
+## Testing if hardening was successful
+  
+The first thing we need to do is to restart the ssh service to apply our changes
+  
+![image](https://github.com/user-attachments/assets/388cd821-2f0f-44a6-adc5-9cb250b5c550)
+  
+
