@@ -60,6 +60,23 @@ Here are the config options I set in order to fulfill the specifications
   
 # Task 2 Server Hardening: Firewall
   
+Our current server is using iptables as a firewall to handle packets. With an initial look we can see that input, output and forward packets are all being accepted.
+  
+![image](https://github.com/user-attachments/assets/26f76be9-d6d3-420c-b491-b4f1b3409b5b)
+  
+The requirements outlined in the assignment descriptor require OUTPUT to be accepted which is already the case. However, INPUT packets should be dropped unless by default and overridden by specific cases. This is achieved with the iptables rule below.
+  
+![image](https://github.com/user-attachments/assets/4604fa8f-9d86-440f-af46-e48c489990f6)
+  
+Although not specified in the assignment descriptor, I felt it was more secure to implement a forward drop policy as we are not expecting any incoming packets to be forwarded and can drop such packets.
+  
+![image](https://github.com/user-attachments/assets/0b661057-5bf8-4ca7-a613-519b8e93b851)
+  
+Next I enabled incoming connections from our loopback address
+  
+![image](https://github.com/user-attachments/assets/71303fc8-31be-4d9b-b5bc-5bf35862081b)
+
+  
 
   
 
