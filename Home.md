@@ -202,6 +202,8 @@ The last thing we did was recompile the source code so that the XSS fix is appli
   
 # Task 5: Secure web app traffic
   
+## Creating ssl cert
+  
 In order to secure our web app traffic we started with creating the self-signed ssl certificate using a java keystore
   
 ![image](https://github.com/user-attachments/assets/ff01c4dc-79ed-48ab-b305-4235fef076d4)
@@ -211,7 +213,9 @@ Next we edited the apache tomcat configuration at ```/opt/tomcat/conf/server.xml
 <Connector SSLEnabled="true" acceptCount="100" clientAuth="false" disableUploadTimeout="true" enableLookups="false" maxThreads="25" port="443" keystoreFile="/home/elliot_alderson/keystore.jks" keystorePass="MrRobot" protocol="org.apache.coyote.http11.Http11NioProtocol" scheme="https" secure="true"  sslProtocol="TLS"  />
 ```
   
-The next and final thing to do was enforce https by modifying the config at ```/opt/tomcat/conf/web.xml``` by adding these configs right at the bottom of the file
+## Enforce https
+  
+The next thing to do was enforce https by modifying the config at ```/opt/tomcat/conf/web.xml``` by adding these configs right at the bottom of the file
 ```
 <security-constraint>
   <web-resource-collection>
@@ -223,6 +227,21 @@ The next and final thing to do was enforce https by modifying the config at ```/
   </user-data-constraint>
 </security-constraint>
 ```
+  
+Finally we simply restart tomcat and it should be up and running
+  
+![image](https://github.com/user-attachments/assets/9712d86c-a65f-4b13-b191-0c2f162a879b)
+  
+## Testing cert and https enforcement
+  
+![image](https://github.com/user-attachments/assets/5274fd1f-535e-473b-b705-be6e721b4053)
+  
+![image](https://github.com/user-attachments/assets/656199dc-b770-4826-8d5d-92a8682dbb2e)
+  
+# Task 6: Secure Password Storage
+
+## INCOMPLETE
+
   
 
   
