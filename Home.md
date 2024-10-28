@@ -100,6 +100,13 @@ Then I ran the save command and wrote it to ```/etc/iptables/rules.v4```
   
 ![image](https://github.com/user-attachments/assets/63496f26-0d34-42a3-9b7a-a1c038c2aa9a)
   
+In order to test our rules were persistent I restarted the machine
+  
+![image](https://github.com/user-attachments/assets/a102dfe9-a3eb-4492-b1be-75ee9a47c4e9)
+  
+![image](https://github.com/user-attachments/assets/e7997515-47c7-42f0-9ba9-819ad62bee3c)
+  
+After that restart we can see above that the rules are still there.
 
   
   
