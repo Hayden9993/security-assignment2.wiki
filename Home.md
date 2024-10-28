@@ -48,7 +48,15 @@ Firstly we need to install fail2ban using apt
   
 ![image](https://github.com/user-attachments/assets/d60e68b5-e091-417c-b1c5-006e6f6a58a4)
   
-Now we need to configure the newly installed fail2ban at ```/etc/fail2ban/jail.conf```
+Now we need to make a copy of the configuration file of the newly installed fail2ban at ```/etc/fail2ban/jail.conf```
+  
+![image](https://github.com/user-attachments/assets/5a5385db-e2a6-4c82-893e-1b785830122d)
+  
+This ```jail.local``` file is where we will be doing our configuration as future package upgrades may override the jail.conf file with new defaults
+  
+Here are the config options I set in order to fulfill the specifications
+  
+![image](https://github.com/user-attachments/assets/b4d818af-81ee-46e3-be8c-41206ce1b9e0)
   
 ## Testing if hardening was successful
   
