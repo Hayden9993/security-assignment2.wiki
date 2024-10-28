@@ -1,1 +1,47 @@
-Welcome to the security-assignment2 wiki!
+# Task 1 Service Hardening
+
+## Configuring SSH
+
+### Display banner
+  
+The first thing to do before making any configuration changes to the ```sshd_config``` file was to back it up.
+  
+![image](https://github.com/user-attachments/assets/faf1a25f-fd65-4b62-b4b0-9cd08655e7da)
+  
+The next thing to do is to create a banner
+  
+![image](https://github.com/user-attachments/assets/9fd3c3a2-bd02-4ddc-9de5-9407b60275f0)
+  
+![image](https://github.com/user-attachments/assets/aa5921e3-6e3c-426a-b88d-2f3369201a39)
+  
+Now we just need to add a line in the config to use this banner we have created.
+  
+![image](https://github.com/user-attachments/assets/bcef41f8-8183-4dc9-9183-b45f7a001a1f)
+  
+### Disabling X11 Connections
+  
+_Just like with our banner these configurations are made to the ```sshd_config``` file located at ```/etc/ssh/```_
+  
+In order to disable x11 connections we can simply change to default x11 forwarding value from yes to no as shown below.
+  
+![image](https://github.com/user-attachments/assets/4a4da292-5a5c-4789-a15c-c65f38c68872)
+  
+### Improving logging facilities
+  
+In order to improve our logging facilities I set the log level to verbose instead of info
+  
+![image](https://github.com/user-attachments/assets/24082188-028e-4d14-9ef8-2e0ad8a89aa4)
+  
+### Removing the last login display
+  
+This can be achieved by changing the default value from yes to no for the option "PrintLastLog"
+  
+![image](https://github.com/user-attachments/assets/1f15fd2e-96e8-4ff2-8016-7e7cc253fd69)
+  
+### Reduce the login grace time to 30 seconds from 2 minutes
+  
+![image](https://github.com/user-attachments/assets/885b7d59-1296-42c0-832b-216c165f923a)
+  
+## Installing Fail2ban
+
+## Configuring Fail2ban
