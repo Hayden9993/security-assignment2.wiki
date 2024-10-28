@@ -150,6 +150,10 @@ I used the script to compile the code rather than doing it manually.
   
 The noticeboard web page has an xss vulnerability that has already been used to store a script on to our noticeboard database table.
   
+## Finding the stored XSS exploit
+  
+
+  
 ## Removing the XSS exploit from the database
 
 ## Implementing a solution to remove the XSS vulnerability
