@@ -92,6 +92,11 @@ And this final rule is to allow incoming tcp traffic over port 443 (https)
   
 ![image](https://github.com/user-attachments/assets/a9a7ceb9-8575-4fda-bfc1-46496c1ea95f)
   
+In order to make these rules persistent on boot by generating a iptables rules.v4 file, I installed iptables-persistent
+  
+![image](https://github.com/user-attachments/assets/9be8fada-cfe0-4d33-af2d-fc78ffa930f2)
+  
+  
 
   
 
