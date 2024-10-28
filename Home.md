@@ -60,8 +60,10 @@ Here are the config options I set in order to fulfill the specifications
   
 ## Testing if hardening was successful
   
-The first thing we need to do is to restart the ssh service to apply our changes
+The first thing we need to do is to restart the ssh and fail2ban services to apply our changes
   
-![image](https://github.com/user-attachments/assets/388cd821-2f0f-44a6-adc5-9cb250b5c550)
+![image](https://github.com/user-attachments/assets/44da5743-959a-4213-a166-92cb7b1200e4)
+  
+Now in order to test some of my hardening changes I will connect into our server via ssh from my private pc.
   
 
