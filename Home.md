@@ -96,6 +96,12 @@ In order to make these rules persistent on boot by generating a iptables rules.v
   
 ![image](https://github.com/user-attachments/assets/9be8fada-cfe0-4d33-af2d-fc78ffa930f2)
   
+Then I ran the save command and wrote it to ```/etc/iptables/rules.v4```
+  
+![image](https://github.com/user-attachments/assets/63496f26-0d34-42a3-9b7a-a1c038c2aa9a)
+  
+
+  
   
 
   
