@@ -177,7 +177,10 @@ Now we need to modify our compile script to use this new library resource when c
 ![image](https://github.com/user-attachments/assets/14d1e545-afe0-49bc-a315-86f8c017d15b)
   
 In the above screenshots I have added two lines of code that should prevent XSS in the noticeboard.java file. One is importing the Encode method from the owasp encoder library we installed earlier and the other is running the encode to html method of that libraries encoder class.
-
+  
+![image](https://github.com/user-attachments/assets/02942708-bcbe-4a94-9922-f763f31d7ca9)
+  
+The last thing we did was recompile the source code so that the XSS fix is applied to the web application.
   
 
 
