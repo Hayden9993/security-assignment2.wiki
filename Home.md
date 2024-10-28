@@ -79,6 +79,20 @@ Next I enabled incoming connections from our loopback address
 With our current setup incoming packets that are established or related will be dropped. To fix this I added this rule
   
 ![image](https://github.com/user-attachments/assets/8d28b4f8-9029-47fd-90a4-c771a493ead7)
+
+Now to allow incoming tcp traffic over ssh only from internal networks (10.25.0.0 and 10.118.0.0) (I assumed that the netmask for these networks was /24)
+  
+![image](https://github.com/user-attachments/assets/83cf3a7a-e8fd-4b37-83cb-ffcb70c34599)
+  
+This rule below is to allow incoming tcp traffic over port 80 (http)
+  
+![image](https://github.com/user-attachments/assets/f36bc580-6b1d-471e-9f45-b7f72ff1903f)
+  
+And this final rule is to allow incoming tcp traffic over port 443 (https)
+  
+![image](https://github.com/user-attachments/assets/a9a7ceb9-8575-4fda-bfc1-46496c1ea95f)
+  
+
   
 
 
