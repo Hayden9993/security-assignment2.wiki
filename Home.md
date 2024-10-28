@@ -57,13 +57,8 @@ This ```jail.local``` file is where we will be doing our configuration as future
 Here are the config options I set in order to fulfill the specifications
   
 ![image](https://github.com/user-attachments/assets/b4d818af-81ee-46e3-be8c-41206ce1b9e0)
+
   
-## Testing if hardening was successful
-  
-The first thing we need to do is to restart the ssh and fail2ban services to apply our changes
-  
-![image](https://github.com/user-attachments/assets/44da5743-959a-4213-a166-92cb7b1200e4)
-  
-Now in order to test some of my hardening changes I will connect into our server via ssh from my private pc.
+
   
 
