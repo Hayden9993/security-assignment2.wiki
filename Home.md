@@ -1,4 +1,4 @@
-# Task 1 Service Hardening
+# Task 1 Service Hardening: Secure Shell
 
 ## Configuring SSH
 
