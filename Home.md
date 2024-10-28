@@ -148,6 +148,40 @@ I used the script to compile the code rather than doing it manually.
   
 # Task 4: Secure Against Cross-site Scripting (XSS) Attacks
   
+The noticeboard web page has an xss vulnerability that has already been used to store a script on to our noticeboard database table.
+  
+## Removing the XSS exploit from the database
+
+## Implementing a solution to remove the XSS vulnerability
+  
+We will be using the OWASP java encoder to encode user inputs. This will encode any possible html tags so that they can't be executed as a script by our users when they view that malicious data.
+  
+## Installing OWASP encoder
+  
+We grabbed the jar file for the encoder below
+  
+![image](https://github.com/user-attachments/assets/e1ec7dcb-3941-4544-8423-f0cea622fb2b)
+  
+Then we had to move it into the proper library directory in the ecorp webapp source code
+  
+![image](https://github.com/user-attachments/assets/443c516b-bf54-429b-9ebd-dabccd510d5b)
+  
+Now we need to modify our compile script to use this new library resource when compiling the Noticeboard app
+  
+![image](https://github.com/user-attachments/assets/4fe9333f-f359-472e-9161-ef016b5d3b8e)
+  
+## encoding comments on noticeboard
+  
+![image](https://github.com/user-attachments/assets/7fbc0c48-4bf6-4a3e-a71e-0ed53e3a8e02)
+  
+![image](https://github.com/user-attachments/assets/14d1e545-afe0-49bc-a315-86f8c017d15b)
+  
+In the above screenshots I have added two lines of code that should prevent XSS in the noticeboard.java file. One is importing the Encode method from the owasp encoder library we installed earlier and the other is running the encode to html method of that libraries encoder class.
+
+  
+
+
+
 
 
 
