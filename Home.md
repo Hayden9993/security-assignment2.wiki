@@ -107,6 +107,10 @@ In order to test our rules were persistent I restarted the machine
 ![image](https://github.com/user-attachments/assets/e7997515-47c7-42f0-9ba9-819ad62bee3c)
   
 After that restart we can see above that the rules are still there.
+  
+# Task 3: Secure WebApp Against SQL Injection Attacks
+  
+
 
   
   
