@@ -152,10 +152,24 @@ The noticeboard web page has an xss vulnerability that has already been used to 
   
 ## Finding the stored XSS exploit
   
-
+Firstly we needed to connect to the mysql instance
+  
+![image](https://github.com/user-attachments/assets/e1ee0c76-d6f4-4667-a08f-768579ad1440)
+  
+Then connect to the ecorp database
+  
+![image](https://github.com/user-attachments/assets/9c535bb9-deef-4f8d-a522-7d334e477ae3)
+  
+After a selecting all the data from the noticeboard table we can see the stored xss attack clearly
+  
+![image](https://github.com/user-attachments/assets/c9b7a1e5-40f0-4c11-b482-39c626bd4319)
   
 ## Removing the XSS exploit from the database
-
+  
+To remove the malicious data we ran the command below and checked that it was gone afterwards
+  
+![image](https://github.com/user-attachments/assets/68a66c35-7bb7-4c88-91eb-a3bdd84c2700)
+  
 ## Implementing a solution to remove the XSS vulnerability
   
 We will be using the OWASP java encoder to encode user inputs. This will encode any possible html tags so that they can't be executed as a script by our users when they view that malicious data.
@@ -185,6 +199,33 @@ In the above screenshots I have added two lines of code that should prevent XSS 
 ![image](https://github.com/user-attachments/assets/02942708-bcbe-4a94-9922-f763f31d7ca9)
   
 The last thing we did was recompile the source code so that the XSS fix is applied to the web application.
+  
+# Task 5: Secure web app traffic
+  
+In order to secure our web app traffic we started with creating the self-signed ssl certificate using a java keystore
+  
+![image](https://github.com/user-attachments/assets/ff01c4dc-79ed-48ab-b305-4235fef076d4)
+  
+Next we edited the apache tomcat configuration at ```/opt/tomcat/conf/server.xml``` with this config:
+```
+<Connector SSLEnabled="true" acceptCount="100" clientAuth="false" disableUploadTimeout="true" enableLookups="false" maxThreads="25" port="443" keystoreFile="/home/elliot_alderson/keystore.jks" keystorePass="MrRobot" protocol="org.apache.coyote.http11.Http11NioProtocol" scheme="https" secure="true"  sslProtocol="TLS"  />
+```
+  
+The next and final thing to do was enforce https by modifying the config at ```/opt/tomcat/conf/web.xml``` by adding these configs right at the bottom of the file
+```
+<security-constraint>
+  <web-resource-collection>
+      <web-resource-name>ecorp</web-resource-name>
+      <url-pattern>/*</url-pattern>
+  </web-resource-collection>
+  <user-data-constraint>
+      <transport-guarantee>CONFIDENTIAL</transport-guarantee>
+  </user-data-constraint>
+</security-constraint>
+```
+  
+
+  
   
 
 
