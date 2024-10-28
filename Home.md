@@ -57,7 +57,8 @@ This ```jail.local``` file is where we will be doing our configuration as future
 Here are the config options I set in order to fulfill the specifications
   
 ![image](https://github.com/user-attachments/assets/b4d818af-81ee-46e3-be8c-41206ce1b9e0)
-
+  
+# Task 2 Server Hardening: Firewall
   
 
   
