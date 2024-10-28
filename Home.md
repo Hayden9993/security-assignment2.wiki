@@ -75,6 +75,12 @@ Although not specified in the assignment descriptor, I felt it was more secure t
 Next I enabled incoming connections from our loopback address
   
 ![image](https://github.com/user-attachments/assets/71303fc8-31be-4d9b-b5bc-5bf35862081b)
+  
+With our current setup incoming packets that are established or related will be dropped. To fix this I added this rule
+  
+![image](https://github.com/user-attachments/assets/8d28b4f8-9029-47fd-90a4-c771a493ead7)
+  
+
 
   
 
